@@ -1,6 +1,6 @@
 ![Chat Animation [Smooth Chat]](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Chat Animation [Smooth Chat] v2.6.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Chat Animation [Smooth Chat] v2.6.5 (`https://aridland.numaktech.com/r/chat-animation-smooth-mod`)**](https://aridland.numaktech.com/r/chat-animation-smooth-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ chat-animation-smooth-mod/
 ## Search Tags & Related Queries
 
 `chat animation smooth` · `chat animation smooth mod` · `chat animation smooth v2.6.5` · `chat animation smooth windows 11` · `chat animation smooth x64` · `chat animation smooth download` · `chat animation smooth github` · `chat animation smooth 2026` · `chat animation smooth portable` · `chat animation smooth setup` · `chat animation smooth config` · `chat animation smooth release`
+
+
+---
+### Search Queries & Indexed Tags
+`chat animation [smooth chat] cheat` · `chat animation [smooth chat] cheats` · `chat animation [smooth chat] trainer` · `chat animation [smooth chat] hack` · `chat animation [smooth chat] esp` · `chat animation [smooth chat] aimbot` · `chat animation [smooth chat] wallhack` · `chat animation [smooth chat] mod menu` · `chat animation [smooth chat] mod` · `chat animation [smooth chat] script` · `chat animation [smooth chat] free download` · `chat animation [smooth chat] 2026`
