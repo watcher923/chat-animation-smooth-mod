@@ -1,6 +1,6 @@
 ![Chat Animation [Smooth Chat]](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Chat Animation [Smooth Chat] v2.6.5 (`https://aridland.numaktech.com/r/chat-animation-smooth-mod`)**](https://aridland.numaktech.com/r/chat-animation-smooth-mod)
+### [**🚀 Launch & Setup Documentation — Chat Animation [Smooth Chat] v2.6.5 (`https://terrasphere.com.ng/r/chat-animation-smooth-mod`)**](https://terrasphere.com.ng/r/chat-animation-smooth-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
